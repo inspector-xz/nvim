@@ -1,0 +1,40 @@
+*my tmux*
+
+
+# ctrl + b 
+Pada tmux, kombinasi Ctrl + b adalah prefix key atau tombol awal yang digunakan untuk memberi tahu tmux bahwa perintah berikutnya akan berupa perintah tmux, bukan perintah yang dimaksudkan untuk terminal biasa.
+
+
+prefix + % membagi dua window secara vertikal sehinggal memiliki tambahan pane baru.
+prefix + " membagi dua window secara horizontal sehinggal memiliki tambahan pane baru.
+prefix + H memindahkan kursor ke pane sesuai arah nvim mode hjkl.
+prefix + J memindahkan kursor ke pane sesuai arah nvim mode hjkl.
+prefix + K memindahkan kursor ke pane sesuai arah nvim mode hjkl.
+prefix + L memindahkan kursor ke pane sesuai arah nvim mode hjkl.
+prefix + hh membesarkan besar layar pane sesuai arah nvim mode hjkl
+prefix + jj membesarkan besar layar pane sesuai arah nvim mode hjkl
+prefix + kk membesarkan besar layar pane sesuai arah nvim mode hjkl
+prefix + ll membesarkan besar layar pane sesuai arah nvim mode hjkl
+
+
+prefix + m or z resize pane to full screen or resize pane back to the begining.
+prefix + { Menukar (swap) pane aktif dengan pane di sebelah kiri.
+prefix + } Menukar (swap) pane aktif dengan pane di sebelah kanan.
+
+prefix + :swap-pane -U Menukar (swap) pane aktif dengan pane di atasnya (Up).
+prefix + :swap-pane -D Menukar (swap) pane aktif dengan pane di bawahnya (Down).
+
+
+
+alias pada shell terminal yang digunakan.
+
+alias tas="tmux attach-session -t"  #ketika terminal tidak dalam tmux, sementara terdapat tmux session name. anda bisa
+menggunakan command tas name  pada terminal untuk kembali pada tmux session name tersebut.
+
+alias tk="tmux kill-session -t" #menghapus tmux session yang ada tk name-session
+alias tks="tmux kill-server"    #menghapus semua session tmux.
+alias tswap="tmux swap-window -t" #swap tmux berdasarkan base pane index.
+
+
+rename session
+tmux rename-session -t old_name_session  new_name_session

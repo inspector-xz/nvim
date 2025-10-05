@@ -1,0 +1,47 @@
+*my nvim motion*
+
+#. NORMAL MODE
+
+h navigate cursor ke kiri
+l navigate cursor ke kanan
+k navigate cursor ke atas
+j navigate cursor ke bawah
+
+5h navigate cursor ke kiri sebanyak 5 character
+5l navigate cursor ke kanan sebanyak 5 character
+5k navigate cursor ke atas sebanyak 5 baris
+5j navigate cursor ke bawah sebanyak 5 baris
+
+f. jump tu character (.) on that line
+
+{ jump to paragraph above
+2{ jump to paragraph above 2 times.
+
+} jump to paragraph bottom
+2} jump to paragraph above 2 bottom.
+
+gg memindahkan cursor baris pertama teratas.
+G memindahkan cursor baris terakhir
+
+$ memindakah cursor diakhir character line
+A memindakah cursor diakhir character line dan mengubah mode dari normal ke write mode.
+^ memindahkan cursor ke awal character line
+I memindakah cursor ke awal character line dan mengubah mode dari normal ke write mode.
+o menambahkan baris bawah dan mengunah mode dari normal mode ke write mode
+oline menambahkan baris atas dan mengunah mode dari normal mode ke write mode
+
+diw menghapus string
+ciw menghapus string dan mengubah mode dari normal mode ke write mode
+
+
+dib menhapus all character yang ada didalam paranthesis (ada)
+cib menhapus all character yang ada didalam paranthesis (ada) dan mengubah mode dari normal ke write mode.
+
+diB menghapus all character yang ada didalam bracket {}
+ciB menghapus all character yang ada didalam bracket {} dan mengubah mode dari normal ke write mode.
+
+dab menhapus all character yang ada didalam paranthesis (ada) dan paranthesisnya juga dihapus
+cab menhapus all character yang ada didalam paranthesis (ada), paranthesisnya juga dihapus dan mengubah mode dari normal ke write mode.
+
+daB menghapus all character yang ada didalam bracket {} dan bracketnya juga dihapus
+caB menghapus all character yang ada didalam bracket {}, bracketnya juga dihapus dan mengubah mode dari normal ke write mode.

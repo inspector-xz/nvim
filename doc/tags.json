@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "my_tmux",
+    "file": "my_tmux.txt"
+  },
+  {
+    "tag": "mykeymap",
+    "file": "mykeymap.txt"
+  },
+  {
+    "tag": "my_nvim_motion",
+    "file": "my_nvim_motion.txt"
+  },
+  {
+    "tag": "myregex",
+    "file": "myregex.txt"
+  }
+]
